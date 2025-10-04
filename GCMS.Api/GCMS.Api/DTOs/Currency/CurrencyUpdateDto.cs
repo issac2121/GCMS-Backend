@@ -1,0 +1,18 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace GCMS.Api.DTOs.Currency
+{
+    public class CurrencyUpdateDto
+    {
+        [Required, MaxLength(50)]
+        public string Name { get; set; } = string.Empty;
+
+        [MaxLength(5)]
+        public string? Symbol { get; set; }
+
+        [MaxLength(50)]
+        public string? Country { get; set; }
+
+        public bool IsActive { get; set; }
+    }
+}
